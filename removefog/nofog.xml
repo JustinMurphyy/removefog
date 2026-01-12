@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<timecycle_modifier_data>
+  <modifier name="nofog" numMods="24" userFlags="0">
+    <fog_start value="50000.0 50000.0" />
+    <fog_density value="0.0 0.0" />
+    <fog_falloff value="0.0 0.0" />
+    <fog_base_height value="0.0 0.0" />
+    <fog_haze_hdr value="0.0 0.0" />
+    <fog_ray_density value="0.0 0.0" />
+    <fog_ray_intensity value="0.0 0.0" />
+    <fog_vol_light_range value="0.0 0.0" />
+    <fog_vol_light_intsty value="0.0 0.0" />
+    <fog_vol_light_size value="0.0 0.0" />
+    <far_clip value="50000.0 50000.0" />
+    <farclip value="50000.0 50000.0" />
+    <postfx_noise value="0.0 0.0" />
+    <postfx_noise_size value="0.0 0.0" />
+  </modifier>
+</timecycle_modifier_data>

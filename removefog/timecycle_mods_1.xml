@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<timecycle_modifier_data>
+  <modifier name="default" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <postfx_noise_size value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <fog_haze_hdr value="0.000 0.000" />
+    <fog_ray_density value="0.000 0.000" />
+    <fog_near_col_r value="0.000 0.000" />
+    <fog_near_col_g value="0.000 0.000" />
+    <fog_near_col_b value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="EXTRASUNNY" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <postfx_noise_size value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <fog_haze_hdr value="0.000 0.000" />
+    <fog_ray_density value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="CLEAR" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <postfx_noise_size value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <fog_haze_hdr value="0.000 0.000" />
+    <fog_ray_density value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="CLOUDS" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <postfx_noise_size value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <fog_haze_hdr value="0.000 0.000" />
+    <fog_ray_density value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="SMOG" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <postfx_noise_size value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <fog_haze_hdr value="0.000 0.000" />
+    <fog_ray_density value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="OVERCAST" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <postfx_noise_size value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <fog_haze_hdr value="0.000 0.000" />
+    <fog_ray_density value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="RAIN" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <postfx_noise_size value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <fog_haze_hdr value="0.000 0.000" />
+    <fog_ray_density value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="THUNDER" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <postfx_noise_size value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <fog_haze_hdr value="0.000 0.000" />
+    <fog_ray_density value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="CLEARING" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <postfx_noise_size value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <fog_haze_hdr value="0.000 0.000" />
+    <fog_ray_density value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="NEUTRAL" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <postfx_noise_size value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <fog_haze_hdr value="0.000 0.000" />
+    <fog_ray_density value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="FOGGY" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <postfx_noise_size value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <fog_haze_hdr value="0.000 0.000" />
+    <fog_ray_density value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+</timecycle_modifier_data>

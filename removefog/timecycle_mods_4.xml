@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<timecycle_modifier_data>
+  <modifier name="cinema" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="cinema_BW" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="stunt_cam" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="overwater" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="NG_blackout" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="hillstunnel" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="heist_island" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+</timecycle_modifier_data>

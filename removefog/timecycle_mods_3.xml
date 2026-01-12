@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<timecycle_modifier_data>
+  <modifier name="underground" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="underwater" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="underwater_deep" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="yell_tunnel_nodirect" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="NG_filmnoir_BW01" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+
+  <modifier name="prologue" numMods="41" userFlags="0">
+    <postfx_noise value="0.000 0.000" />
+    <fog_start value="10000.000 10000.000" />
+    <fog_density value="0.000 0.000" />
+    <fog_falloff value="0.000 0.000" />
+    <farclip value="100000.000 100000.000" />
+  </modifier>
+</timecycle_modifier_data>
